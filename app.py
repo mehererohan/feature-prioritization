@@ -87,7 +87,7 @@ if "features_data" in st.session_state:
             return "background-color: #FCEBEB; color: #791F1F"
 
     st.dataframe(
-    df.style.applymap(color_score, subset=["Priority Score"]).format({"Priority Score": "{:.1f}"}),
+    df.style.map(color_score, subset=["Priority Score"]).format({"Priority Score": "{:.1f}"}),
     use_container_width=True,
     column_config={
         "Reason": st.column_config.TextColumn(width="large"),
